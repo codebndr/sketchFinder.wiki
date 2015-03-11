@@ -2,14 +2,14 @@
 The libraries detecor would accept the absolute path of Arduino project folder as input. 
 ##Output
 The libraries detector returns a list of `libraries` detected in the project folder, each `library` object contains the its library folder whose attribute name is `folder` and it also contains the following metadata infomation:  
-* name  
-* version
-* author
-* maintainer 
-* sentence
-* paragraph
-* url
-* architectures  
+* `name` - name of the library  
+* `version` - the version of the library
+* `author` - the author of the library
+* `maintainer` - the maintainer of the libary 
+* `sentence` - a brief description of the functionality of the library
+* `paragraph` - some feature points about this library.
+* `url` - the website url of detailed description of the library in Arduino.cc
+* `architectures` - <strong>I'm not sure about this metadata.</strong>  
  
 ###Example
 If we have a library `bridge` and `Esplora` in the project folder, then the libraries detetor will return the following list:  

@@ -21,7 +21,7 @@ For example, the command:
 
 Might very well return:
 
-`Projects:
+```Projects:
 > seekerakos
  > receiver
  > transimiter
@@ -30,4 +30,4 @@ Might very well return:
 
 ----------------------------------------------------------------------
 > libraries
- readme.txt`
+ readme.txt

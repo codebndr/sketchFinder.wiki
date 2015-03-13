@@ -3,3 +3,5 @@ To use SketchFinder, open the console and navigate to the directory in which it 
 `java SketchFinder.java filepath [args]`
 
 with `filepath` and `[args]` replaced by the appropriate filepath and arguments, if any.
+
+The program cannot currently be installed, it must be run as a Java script.

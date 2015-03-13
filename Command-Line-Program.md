@@ -21,4 +21,13 @@ For example, the command:
 
 Might very well return:
 
-`Projects:\n> seekerakos\n > receiver\n > transimiter\n > transmiter_ino\n\n----------------------------------------------------------------------\n> libraries\n readme.txt`
+`Projects:
+> seekerakos
+ > receiver
+ > transimiter
+ > transmiter_ino
+
+
+----------------------------------------------------------------------
+> libraries
+ readme.txt`

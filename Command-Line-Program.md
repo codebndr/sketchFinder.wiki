@@ -16,7 +16,7 @@ SketchFinder returns an indented tree of the folders and files, in alphabetical 
 
 ###Example
 
-For example, the command: 
+For example, if we want to hide the project files, the command: 
 `java SketchFinder.java /sketchFinder/test_sketchbooks/seekerakos hideProjectFiles`
 
 Might very well return:
@@ -27,6 +27,15 @@ Might very well return:
  > transimiter
  > transmiter_ino
 
+If we want to hide the extensions of the file, the command:
+`java SketchFinder.java /sketchFinder/test_sketchbooks/seekerakos hideExtensions`
+
+Might very well return:
+  
+```Projects:  
+> seekerakos
+ > receiver  
+ >
 
 ----------------------------------------------------------------------
 > libraries

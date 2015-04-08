@@ -26,7 +26,7 @@ Might very well return:
  > receiver
  > transimiter
  > transmiter_ino
-
+```
 If we want to hide the extensions of the file, the command:
 `java SketchFinder.java /sketchFinder/test_sketchbooks/seekerakos hideExtensions`
 

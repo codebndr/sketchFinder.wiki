@@ -30,7 +30,25 @@ Might well return:
   > relay.ino
   > servo_micro.ino
   > thermal_sensor.ino
-``` 
+------------------------------------------------------------------
+> library
+  > GSM
+    > GsmWebClient
+      > GsmWebClient.ino
+    > GsmWebServer
+      > GsmWebServer.ino
+    > MakeVoiceCall
+      > MakeVoiceCall.ino
+    > Tools
+      > BandManagement
+        > BandManagement.ino
+      > GsmScanNetworks
+        > GsmScanNetworks.ino
+  > Servo
+    > Knob
+      > Knob.ino
+    > Sweep
+      > Sweep.ino
  
 If we want to hide the project files, the command:   
 `java SketchFinder /sketchFinder/test_sketchbooks/seekerakos hideProjectFiles`

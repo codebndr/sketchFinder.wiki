@@ -16,27 +16,66 @@ SketchFinder returns an indented tree of the folders and files, in alphabetical 
 
 ###Example
 
-For example, if we want to hide the project files, the command: 
-`java SketchFinder.java /sketchFinder/test_sketchbooks/seekerakos hideProjectFiles`
+For example, the command:
+`java SketchFinder /sketchFinder/test_sketchbooks/seekerakos`  
+  
+Might well return:  
+```Projects:  
+> seekerakos
+  > receiver
+    > receiver.ino  
+  > transmiter
+    > transmiter.ino
+  > transmiter_ino
+    > transmiter_ino.ino
+  > range_detector.ino
+  > relay.ino
+  > servo_micro.ino
+  > thermal_sensor.ino
+``` 
+ 
+If we want to hide the project files, the command: 
+`java SketchFinder /sketchFinder/test_sketchbooks/seekerakos hideProjectFiles`
 
 Might very well return:
 
 ```Projects:
 > seekerakos
- > receiver
- > transimiter
- > transmiter_ino
+  > receiver
+  > transimiter
+  > transmiter_ino
 ```
+
 If we want to hide the extensions of the file, the command:
-`java SketchFinder.java /sketchFinder/test_sketchbooks/seekerakos hideExtensions`
+`java SketchFinder /sketchFinder/test_sketchbooks/seekerakos hideExtensions`
 
 Might very well return:
   
 ```Projects:  
 > seekerakos
- > receiver  
- >
+  > receiver
+    > receiver  
+  > transmiter
+    > transmiter
+  > transmiter_ino
+    > transmiter_ino
+```
 
-----------------------------------------------------------------------
-> libraries
- readme.txt
+If we want to hide the extensions of the file, the command:
+`java SketchFinder /sketchFinder/test_sketchbooks/seekerakos showHiddenFiles`
+
+Might very well return:
+  
+```Projects:  
+> seekerakos
+  > receiver
+    > receiver  
+  > transmiter
+    > transmiter
+  > transmiter_ino
+    > transmiter_ino
+  > range_detector
+  > relay
+  > servo_micro
+  > thermal_sensor
+```

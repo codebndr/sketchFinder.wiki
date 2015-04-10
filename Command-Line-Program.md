@@ -7,10 +7,8 @@ Otherwise, the input is the filepath of the folder in which the sketches are loc
 
 * `hideExtensions` - Hides the extensions of the files it shows.
 * `showProjectFiles` - Shows the actual files in a project.
-* `hideLibraryFiles` - Hides the actual files in a library.
-* `showHiddenFiles` - Shows files that are hidden, as determined by Java.
-* `showUnderscoreFiles` - Shows files whose names start with an underscore.
- 
+* `hideLibraryFiles` - Hides the actual files in a library.  
+
 ##Output
 SketchFinder returns an indented tree of the folders and files, in alphabetical order. By default, the files of projects are not displayed, only the folders, but the files of libraries are. Also by default, extensions are shown for all files and any files that are hidden or begin with an underscore are not displayed. These options can be changed as explained above.
 
@@ -48,21 +46,6 @@ Might very well return:
 
 If we want to hide the extensions of the file, the command:  
 `java SketchFinder /sketchFinder/test_sketchbooks/seekerakos hideExtensions`
-
-Might very well return:
-  
-```Projects:  
-> seekerakos
-  > receiver
-    > receiver  
-  > transmiter
-    > transmiter
-  > transmiter_ino
-    > transmiter_ino
-```
-
-If we want to hide the extensions of the file, the command:  
-`java SketchFinder /sketchFinder/test_sketchbooks/seekerakos showHiddenFiles`
 
 Might very well return:
   

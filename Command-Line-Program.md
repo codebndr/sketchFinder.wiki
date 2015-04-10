@@ -49,7 +49,7 @@ Might well return:
       > Knob.ino
     > Sweep
       > Sweep.ino
- 
+``` 
 If we want to hide the project files, the command:   
 `java SketchFinder /sketchFinder/test_sketchbooks/seekerakos hideProjectFiles`
 

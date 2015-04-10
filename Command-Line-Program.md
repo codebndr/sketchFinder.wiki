@@ -20,6 +20,29 @@ For example, the command:
 Might well return:  
 ```Projects:  
 > seekerakos
+  > receiver  
+  > transmiter
+  > transmiter_ino
+------------------------------------------------------------------
+> library
+  > GSM
+    > GsmWebClient
+    > GsmWebServer
+    > MakeVoiceCall
+    > Tools
+      > BandManagement
+      > GsmScanNetworks
+  > Servo
+    > Knob
+    > Sweep
+``` 
+If we want to hide the project files, the command:   
+`java SketchFinder /sketchFinder/test_sketchbooks/seekerakos showProjectFiles`
+
+Might very well return:
+
+```Projects:  
+> seekerakos
   > receiver
     > receiver.ino  
   > transmiter
@@ -50,18 +73,6 @@ Might well return:
     > Sweep
       > Sweep.ino
 ``` 
-If we want to hide the project files, the command:   
-`java SketchFinder /sketchFinder/test_sketchbooks/seekerakos hideProjectFiles`
-
-Might very well return:
-
-```Projects:
-> seekerakos
-  > receiver
-  > transimiter
-  > transmiter_ino
-```
-
 If we want to hide the extensions of the file, the command:  
 `java SketchFinder /sketchFinder/test_sketchbooks/seekerakos hideExtensions`
 
@@ -79,4 +90,23 @@ Might very well return:
   > relay
   > servo_micro
   > thermal_sensor
+------------------------------------------------------------------
+> library
+  > GSM
+    > GsmWebClient
+      > GsmWebClient
+    > GsmWebServer
+      > GsmWebServer
+    > MakeVoiceCall
+      > MakeVoiceCall
+    > Tools
+      > BandManagement
+        > BandManagement
+      > GsmScanNetworks
+        > GsmScanNetworks
+  > Servo
+    > Knob
+      > Knob
+    > Sweep
+      > Sweep
 ```

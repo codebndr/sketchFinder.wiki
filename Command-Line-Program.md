@@ -16,7 +16,7 @@ SketchFinder returns an indented tree of the folders and files, in alphabetical 
 
 ###Example
 
-For example, the command:
+For example, the command:  
 `java SketchFinder /sketchFinder/test_sketchbooks/seekerakos`  
   
 Might well return:  

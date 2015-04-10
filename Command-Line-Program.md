@@ -7,8 +7,9 @@ Otherwise, the input is the filepath of the folder in which the sketches are loc
 
 * `hideExtensions` - Hides the extensions of the files it shows.
 * `showProjectFiles` - Shows the actual files in a project.
-* `hideLibraryFiles` - Hides the actual files in a library.  
-
+* `hideLibraryFiles` - Hides the actual files in a library. 
+* `showUnderscoreFiles` - Shows the files whose names start with underscore. 
+* `showHiddenFiles` - Shows the hidden files in a project folder.
 ##Output
 SketchFinder returns an indented tree of the folders and files, in alphabetical order. By default, the files of projects are not displayed, only the folders, but the files of libraries are. Also by default, extensions are shown for all files and any files that are hidden or begin with an underscore are not displayed. These options can be changed as explained above.
 
@@ -78,6 +79,38 @@ If we want to hide the extensions of the file, the command:
 
 Might very well return:
   
+```Projects:  
+> seekerakos
+  > receiver
+    > receiver  
+  > transmiter
+    > transmiter
+  > transmiter_ino
+    > transmiter_ino
+  > range_detector
+  > relay
+  > servo_micro
+  > thermal_sensor
+------------------------------------------------------------------
+> library
+  > GSM
+    > GsmWebClient
+      > GsmWebClient
+    > GsmWebServer
+      > GsmWebServer
+    > MakeVoiceCall
+      > MakeVoiceCall
+    > Tools
+      > BandManagement
+        > BandManagement
+      > GsmScanNetworks
+        > GsmScanNetworks
+  > Servo
+    > Knob
+      > Knob
+    > Sweep
+      > Sweep
+```
 ```Projects:  
 > seekerakos
   > receiver

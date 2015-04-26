@@ -3,9 +3,7 @@ In general, the SketchFinder application finds the projects and libraries in a s
 ##Input
 All options can be found by calling SketchFinder with the argument `-h`, `--h`, `-help`, or `--help`.
   
-There is another option `-import` which allows you import a zip file containing one library folder to the sketch folder. If you use this option, the following arguments are path to the zip file and the path to the skech folder.  
-  
-###Example  
+There is another option `-import` which allows you import a zip file containing one library folder to the sketch folder. If you use this option, the following arguments are path to the zip file and the path to the skech folder.   
   
 For example, the command:  
 `java -jar sketchFinder.jar -import /Path/To/Zip/File /Path/To/SketchFolder`  
